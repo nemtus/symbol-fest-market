@@ -17,11 +17,11 @@
     "@nemtus/symbol-sdk-openapi-generator-typescript-axios": "^0.5.0",
     "axios": "^1.22.0",
     "firebase-admin": "^14.6.0",
-    "firebase-functions": "^7.4.0",
+    "firebase-functions": "^7.4.1",
     "ws": "^8.22.1"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/ws": "^8.18.2",
     "typescript": "^6.0.3"
   },
