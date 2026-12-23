@@ -21,7 +21,7 @@ changed="$(git status --porcelain -- \
   package.json package-lock.json \
   functions/package.json functions/package-lock.json \
   tsconfig.json functions/tsconfig.json \
-  .oxlintrc.json .prettierrc.json 2>/dev/null)"
+  .oxlintrc.json .oxfmtrc.json 2>/dev/null)"
 [ -z "$changed" ] && exit 0
 
 fails=()

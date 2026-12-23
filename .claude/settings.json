@@ -17,7 +17,7 @@
       "Bash(npx tsc:*)",
       "Bash(tsc:*)",
       "Bash(npx oxlint:*)",
-      "Bash(npx prettier:*)",
+      "Bash(npx oxfmt:*)",
       "Bash(firebase emulators:*)",
       "Bash(git status:*)",
       "Bash(git diff:*)",
