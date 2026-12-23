@@ -42,6 +42,11 @@ updates:
       # run ahead of the runtime. Minor/patch still update.
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # Hold the TypeScript major at 6 (kept in step across root and functions).
+      # Moving to 7 (the native compiler) is a deliberate, separately verified step.
+      # Minor/patch still update.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
       # 0.3.0+ ships d.ts that reference `globalAxios.AxiosResponse` as a
       # namespace, which does not resolve under the frontend's
       # `moduleResolution: bundler` (axios' ESM types have no namespace), so
@@ -72,4 +77,9 @@ updates:
     ignore:
       # @types/node tracks the Node 22 functions runtime; hold the major.
       - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # Hold the TypeScript major at 6 (kept in step across root and functions).
+      # Follows the root package; upgrade both together.
+      # Minor/patch still update.
+      - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]

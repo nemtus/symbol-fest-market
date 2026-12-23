@@ -34,6 +34,8 @@ const PublicItem = () => {
           <ItemCardDetail
             store={storeDoc?.data() as Store}
             item={itemDoc?.data() as Item}
+            // exists が true のとき storeDoc は必ず存在する
+            // oxlint-disable-next-line no-unsafe-optional-chaining
             key={(storeDoc?.data() as Store).storeId}
           />
         ) : null}
