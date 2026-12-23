@@ -3,6 +3,12 @@ on:
   push:
     branches:
       - main
+# 同じ環境への firebase deploy が同時に走ると functions の更新が競合して失敗するため、
+# 環境ごとに直列化する。途中キャンセルは中途半端なデプロイ状態を生むので、
+# 実行中のデプロイは止めずに後続を待たせる。
+concurrency:
+  group: cd-firebase-testnet
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
