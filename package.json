@@ -39,8 +39,8 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src",
-    "format": "oxlint --fix src && prettier --write 'src/**/*.{js,jsx,ts,tsx}'",
-    "format:check": "prettier --check 'src/**/*.{js,jsx,ts,tsx}'"
+    "format": "oxlint --fix src && oxfmt src",
+    "format:check": "oxfmt --check src"
   },
   "browserslist": {
     "production": [
@@ -60,9 +60,9 @@
     "@vitejs/plugin-react": "^6.2.1",
     "firebase-tools": "^15.34.2",
     "jsdom": "^29.1.1",
+    "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
     "oxlint-tsgolint": "7.0.2009",
-    "prettier": "^3.9.10",
     "vite": "^8.4.4",
     "vite-plugin-node-polyfills": "^0.28.0",
     "vitest": "^5.1.0"

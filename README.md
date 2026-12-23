@@ -16,7 +16,7 @@ The page will reload if you make edits.
 ### `npm run lint` / `npm run format`
 
 `lint` runs [oxlint](https://oxc.rs/docs/guide/usage/linter) over `src` (config: `.oxlintrc.json`). Type-aware rules are executed by `oxlint-tsgolint`.\
-`format` runs `oxlint --fix` and then Prettier.
+`format` runs `oxlint --fix` and then [oxfmt](https://oxc.rs/docs/guide/usage/formatter) (config: `.oxfmtrc.json`).
 
 ### `npm test`
 
