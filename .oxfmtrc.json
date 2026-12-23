@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "semi": true,
+  // Prettier に無い oxfmt 独自の並べ替えは使わない (package.json の並べ替えは既定で有効)
+  "sortPackageJson": false,
+  "ignorePatterns": ["build"],
+}

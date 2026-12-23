@@ -23,7 +23,7 @@ npm run build:mainnet     # vite build --mode mainnet (.env.mainnet)
 npm test                  # Vitest, run once (npm run test:watch for watch mode)
 npm test -- src/App.test.tsx   # run a single test file
 npm run lint              # oxlint over src (type-aware, config: .oxlintrc.json)
-npm run format            # oxlint --fix + prettier --write over src
+npm run format            # oxlint --fix + oxfmt over src (config: .oxfmtrc.json)
 ```
 
 Cloud Functions (run from `functions/`):
@@ -142,7 +142,7 @@ Auth user. Admin-only actions across `firestore.rules` key off
 
 - TypeScript throughout; linting is **oxlint** (`.oxlintrc.json`), which carries
   over the Airbnb + typescript-eslint type-checked rules that oxlint implements.
-  Type-aware rules run through `oxlint-tsgolint`. Formatting is Prettier only.
+  Type-aware rules run through `oxlint-tsgolint`. Formatting is **oxfmt** (`.oxfmtrc.json`).
   Suppress with `// oxlint-disable-next-line <plugin>/<rule>` (existing
   `eslint-disable` comments are still honoured). Run `npm run format` before
   committing frontend changes.
