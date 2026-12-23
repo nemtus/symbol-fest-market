@@ -16,7 +16,7 @@
       "Bash(npm audit:*)",
       "Bash(npx tsc:*)",
       "Bash(tsc:*)",
-      "Bash(npx eslint:*)",
+      "Bash(npx oxlint:*)",
       "Bash(npx prettier:*)",
       "Bash(firebase emulators:*)",
       "Bash(git status:*)",
