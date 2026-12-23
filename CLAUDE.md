@@ -22,8 +22,8 @@ npm run build:testnet     # vite build --mode testnet (.env.testnet)
 npm run build:mainnet     # vite build --mode mainnet (.env.mainnet)
 npm test                  # Vitest, run once (npm run test:watch for watch mode)
 npm test -- src/App.test.tsx   # run a single test file
-npm run lint              # eslint over src
-npm run format            # eslint --fix + prettier --write over src
+npm run lint              # oxlint over src (type-aware, config: .oxlintrc.json)
+npm run format            # oxlint --fix + prettier --write over src
 ```
 
 Cloud Functions (run from `functions/`):
@@ -140,10 +140,12 @@ Auth user. Admin-only actions across `firestore.rules` key off
 
 ## Conventions
 
-- TypeScript throughout; ESLint 9 flat config (`eslint.config.mjs`) applies the
-  Airbnb + Airbnb-TypeScript rule set via `eslint-config-airbnb-extended/legacy`,
-  plus `typescript-eslint` type-checked rules and `prettier`. Run
-  `npm run format` before committing frontend changes.
+- TypeScript throughout; linting is **oxlint** (`.oxlintrc.json`), which carries
+  over the Airbnb + typescript-eslint type-checked rules that oxlint implements.
+  Type-aware rules run through `oxlint-tsgolint`. Formatting is Prettier only.
+  Suppress with `// oxlint-disable-next-line <plugin>/<rule>` (existing
+  `eslint-disable` comments are still honoured). Run `npm run format` before
+  committing frontend changes.
 - Code comments and all user-facing strings are in Japanese — match the existing
   language when editing.
 - Node 22 is the pinned runtime for functions (`functions/package.json` engines)

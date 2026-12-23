@@ -99,7 +99,7 @@ export interface OrderProps {
 const OrderCard = (orderProps: OrderProps) => {
   const { order } = orderProps;
   const navigate = useNavigate();
-  // eslint-disable-next-line unused-imports/no-unused-vars
+  // oxlint-disable-next-line no-unused-vars
   const [transactionPayload, setTransactionPayload] = useState<string | undefined>(undefined);
   const [transactionPayloadLoading, setTransactionPayloadLoading] = useState(false);
   const [transactionPayloadError, setTransactionPayloadError] = useState<Error | undefined>(undefined);

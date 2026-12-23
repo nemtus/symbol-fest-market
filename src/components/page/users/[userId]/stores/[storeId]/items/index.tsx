@@ -203,6 +203,7 @@ const Items = () => {
                     ? itemCollectionData?.slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage)
                     : itemCollectionData
                   )?.map((document) => (
+                    // oxlint-disable-next-line jsx-a11y/role-has-required-aria-props
                     <TableRow hover role="checkbox" tabIndex={-1} key={document.itemId}>
                       {columns.map((column) => {
                         const value = document[column.id];
